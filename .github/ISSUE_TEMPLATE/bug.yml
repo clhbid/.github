@@ -31,3 +31,25 @@ body:
       label: Anything out of scope
     validations:
       required: false
+  - type: textarea
+    id: deploy-checks
+    attributes:
+      label: Deploy checks
+      description: |
+        Fill this in only when something must be checked or cleaned up once the change is deployed.
+        The issue still closes when its pull request merges; the release runs these and ticks them
+        off. Group them as a checklist, leaving out any group with nothing in it.
+      placeholder: |
+        **Dev:**
+
+        - [ ] ...
+
+        **Production:**
+
+        - [ ] ...
+
+        **After GO:**
+
+        - [ ] e.g. delete data only the old version used
+    validations:
+      required: false
